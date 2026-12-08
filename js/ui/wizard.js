@@ -155,7 +155,8 @@ window.SPC=window.SPC||{};
         const kb = S.store.getKB();
         const cfg = S.store.getConfig();
         const settings = S.store.getSettings();
-        const result = SPC.engine.run(draft, kb, settings.mode);
+        const engineSeed = Object.assign({}, kb, { config: cfg, causeRules: [] });
+        const result = SPC.engine.run(draft, engineSeed, settings.mode);
         const record = {
           id: 'draft-' + Date.now(),
           createdAt: new Date().toISOString(),
