@@ -1,0 +1,43 @@
+@media print {
+  body {
+    background: var(--panel);
+    color: #111;
+  }
+
+  .topbar,
+  .footer,
+  .no-print,
+  .toolbar button,
+  .banner.info {
+    display: none !important;
+  }
+
+  .shell {
+    max-width: none;
+    padding: 0;
+  }
+
+  .card,
+  .severity,
+  .cause-item,
+  .accordion {
+    border-color: #777;
+    break-inside: avoid;
+  }
+
+  .banner.warning,
+  .banner.danger {
+    color: #111;
+    border: 2px solid #555;
+    background: var(--panel);
+  }
+
+  .tag {
+    border: 1px solid #777;
+    color: #111 !important;
+  }
+
+  a {
+    text-decoration: none;
+  }
+}

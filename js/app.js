@@ -1,0 +1,1 @@
+window.SPC=window.SPC||{};(function(S){'use strict';S.store.init();const s=S.store.getSettings();if(s.theme==='light')document.documentElement.classList.add('light');else if(s.theme==='dark')document.documentElement.classList.add('dark');S.router.route();window.addEventListener('error',e=>console.error(e.message));})(window.SPC);
